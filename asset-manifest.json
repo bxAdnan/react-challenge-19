@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/react-challenge-15/static/css/main.5b96a659.css",
-    "main.js": "/react-challenge-15/static/js/main.37e306de.js",
-    "static/js/453.18f4d950.chunk.js": "/react-challenge-15/static/js/453.18f4d950.chunk.js",
-    "index.html": "/react-challenge-15/index.html",
-    "main.5b96a659.css.map": "/react-challenge-15/static/css/main.5b96a659.css.map",
-    "main.37e306de.js.map": "/react-challenge-15/static/js/main.37e306de.js.map",
-    "453.18f4d950.chunk.js.map": "/react-challenge-15/static/js/453.18f4d950.chunk.js.map"
+    "main.css": "/react-challenge-19/static/css/main.5b96a659.css",
+    "main.js": "/react-challenge-19/static/js/main.6b3c1c2d.js",
+    "static/js/453.18f4d950.chunk.js": "/react-challenge-19/static/js/453.18f4d950.chunk.js",
+    "index.html": "/react-challenge-19/index.html",
+    "main.5b96a659.css.map": "/react-challenge-19/static/css/main.5b96a659.css.map",
+    "main.6b3c1c2d.js.map": "/react-challenge-19/static/js/main.6b3c1c2d.js.map",
+    "453.18f4d950.chunk.js.map": "/react-challenge-19/static/js/453.18f4d950.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.5b96a659.css",
-    "static/js/main.37e306de.js"
+    "static/js/main.6b3c1c2d.js"
   ]
 }
